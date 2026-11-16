@@ -1,1 +1,166 @@
-{"schema_version":1,"config_version":30,"config_id":"ota_v2.2.65_c30","key_id":"ed25519_pub_v2","issued_at":"2026-11-07T12:11:19.302659Z","expires_at":"2026-11-21T12:11:19.302659Z","kill_switch":false,"rollout_percentage":0,"rollout_salt":"sera_salt_2026","canary_hashes":["9e1e6f5e49475e901db76776f0e1159c0573e4aca0c3a269bab33ffb585a1f48"],"updates":{"rollout_percentage":0,"min_app_version":"1.0.0","recommended_app_version":"2.2.65","update_url":"https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-universal-0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1.apk","release_notes":"تحديث تجريبي لهاتف المطوّر: تنزيل أصغر مع التحقق من الحزمة والتوقيع والحفاظ على البيانات.","abi_urls":{"universal":"https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-universal-0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1.apk","armeabi-v7a":"https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-armeabi-v7a-5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b.apk","arm64-v8a":"https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-arm64-v8a-924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c.apk","x86_64":"https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-x86_64-e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c.apk"},"abi_sha256":{"universal":"0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1","armeabi-v7a":"5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b","arm64-v8a":"924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c","x86_64":"e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c"},"abi_size_bytes":{"universal":46589735,"armeabi-v7a":28706913,"arm64-v8a":29113749,"x86_64":29306327},"fallback_update_url":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/app-v2.2.65-universal-0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1.apk","fallback_abi_urls":{"armeabi-v7a":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/app-v2.2.65-armeabi-v7a-5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b.apk","arm64-v8a":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/app-v2.2.65-arm64-v8a-924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c.apk","x86_64":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/app-v2.2.65-x86_64-e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c.apk"},"sha256":"0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1","size_bytes":46589735,"version_code":263351470,"abi_version_codes":{"universal":263351470,"armeabi-v7a":263351471,"arm64-v8a":263351472,"x86_64":263351474},"delta_updates":[{"format":"copy-gzip-v1","base_sha256":"8af70fae6ea9aea649927b5f8a4c7d8f0a1c129cc4784f675dfb2eb6fab76d12","base_size_bytes":46589159,"base_version_code":263351460,"target_abi":"universal","target_sha256":"0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1","target_size_bytes":46589735,"target_version_code":263351470,"patch_url":"https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-universal-8af70fae6ea9-a0da18bf912409a86e32d1384cc0bda40b2f187e85e1300ddce7aa77a8b90b7b.cdelta.gz","mirror_url":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-universal-8af70fae6ea9-a0da18bf912409a86e32d1384cc0bda40b2f187e85e1300ddce7aa77a8b90b7b.cdelta.gz","patch_sha256":"a0da18bf912409a86e32d1384cc0bda40b2f187e85e1300ddce7aa77a8b90b7b","patch_size_bytes":10748478},{"format":"copy-gzip-v1","base_sha256":"8af70fae6ea9aea649927b5f8a4c7d8f0a1c129cc4784f675dfb2eb6fab76d12","base_size_bytes":46589159,"base_version_code":263351460,"target_abi":"armeabi-v7a","target_sha256":"5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b","target_size_bytes":28706913,"target_version_code":263351471,"patch_url":"https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-armeabi-v7a-8af70fae6ea9-79d4eff23d11414192c7967a7066bc8da3978066ff151de70bc118f77279666f.cdelta.gz","mirror_url":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-armeabi-v7a-8af70fae6ea9-79d4eff23d11414192c7967a7066bc8da3978066ff151de70bc118f77279666f.cdelta.gz","patch_sha256":"79d4eff23d11414192c7967a7066bc8da3978066ff151de70bc118f77279666f","patch_size_bytes":3847276},{"format":"copy-gzip-v1","base_sha256":"c89c8b5bdb475b79bb2dd2af432fb24a9cf0e3d91b9c0c99eebf52b8b52d2e04","base_size_bytes":28707421,"base_version_code":263351461,"target_abi":"armeabi-v7a","target_sha256":"5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b","target_size_bytes":28706913,"target_version_code":263351471,"patch_url":"https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-armeabi-v7a-c89c8b5bdb47-5d49f9f52abe97a21499174097c34a76e71691a64e00dafb821738bde5cf2c48.cdelta.gz","mirror_url":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-armeabi-v7a-c89c8b5bdb47-5d49f9f52abe97a21499174097c34a76e71691a64e00dafb821738bde5cf2c48.cdelta.gz","patch_sha256":"5d49f9f52abe97a21499174097c34a76e71691a64e00dafb821738bde5cf2c48","patch_size_bytes":3847261},{"format":"copy-gzip-v1","base_sha256":"8af70fae6ea9aea649927b5f8a4c7d8f0a1c129cc4784f675dfb2eb6fab76d12","base_size_bytes":46589159,"base_version_code":263351460,"target_abi":"arm64-v8a","target_sha256":"924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c","target_size_bytes":29113749,"target_version_code":263351472,"patch_url":"https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-arm64-v8a-8af70fae6ea9-69d974817424b26888cf8ea443f85c48276ab7658c89fea2d67d0a195c94eec6.cdelta.gz","mirror_url":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-arm64-v8a-8af70fae6ea9-69d974817424b26888cf8ea443f85c48276ab7658c89fea2d67d0a195c94eec6.cdelta.gz","patch_sha256":"69d974817424b26888cf8ea443f85c48276ab7658c89fea2d67d0a195c94eec6","patch_size_bytes":3510098},{"format":"copy-gzip-v1","base_sha256":"f920a5446ed18e64ea10aa0e5e10800d80ee8c93e44b3e1234ba3410e5956897","base_size_bytes":29110413,"base_version_code":263351462,"target_abi":"arm64-v8a","target_sha256":"924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c","target_size_bytes":29113749,"target_version_code":263351472,"patch_url":"https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-arm64-v8a-f920a5446ed1-be55166cbc916ba41af96cb8bf90e0cad6b6ae73a8b27515af47467086c7105d.cdelta.gz","mirror_url":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-arm64-v8a-f920a5446ed1-be55166cbc916ba41af96cb8bf90e0cad6b6ae73a8b27515af47467086c7105d.cdelta.gz","patch_sha256":"be55166cbc916ba41af96cb8bf90e0cad6b6ae73a8b27515af47467086c7105d","patch_size_bytes":3510094},{"format":"copy-gzip-v1","base_sha256":"8af70fae6ea9aea649927b5f8a4c7d8f0a1c129cc4784f675dfb2eb6fab76d12","base_size_bytes":46589159,"base_version_code":263351460,"target_abi":"x86_64","target_sha256":"e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c","target_size_bytes":29306327,"target_version_code":263351474,"patch_url":"https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-x86_64-8af70fae6ea9-54ca818655c2274c5c913ac5a2635824eeb668263696806ff2e99945fee7171f.cdelta.gz","mirror_url":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-x86_64-8af70fae6ea9-54ca818655c2274c5c913ac5a2635824eeb668263696806ff2e99945fee7171f.cdelta.gz","patch_sha256":"54ca818655c2274c5c913ac5a2635824eeb668263696806ff2e99945fee7171f","patch_size_bytes":3563048},{"format":"copy-gzip-v1","base_sha256":"bc7b8d0fa7dc50d54e9d700d10e807d885359dbcbf5a3a11b641977b3ac5ced3","base_size_bytes":29308583,"base_version_code":263351464,"target_abi":"x86_64","target_sha256":"e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c","target_size_bytes":29306327,"target_version_code":263351474,"patch_url":"https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-x86_64-bc7b8d0fa7dc-874796b1019b26768435b61a433bf9d7bdec6498f4ceceef7668164b302f7b89.cdelta.gz","mirror_url":"https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-x86_64-bc7b8d0fa7dc-874796b1019b26768435b61a433bf9d7bdec6498f4ceceef7668164b302f7b89.cdelta.gz","patch_sha256":"874796b1019b26768435b61a433bf9d7bdec6498f4ceceef7668164b302f7b89","patch_size_bytes":3563046}]},"trending":{"enabled":true,"url":"https://cinemana-trending.gefos893.workers.dev/trending.json","sample_permille":200,"remote_weight":0.6},"signature":"2c1bd47ac1c3e13cec2f9e48508512404fdc7082e8035dae5e999df0bc66eef3e12e8123facc6f67105cc310cdfd22a77c56141d5a15b7deced7092908d49204"}
+{
+  "schema_version": 1,
+  "config_version": 31,
+  "config_id": "ota_v2.2.65_c31",
+  "key_id": "ed25519_pub_v2",
+  "issued_at": "2026-11-16T22:11:35.252781Z",
+  "expires_at": "2026-12-16T22:11:35.252781Z",
+  "kill_switch": false,
+  "rollout_percentage": 0,
+  "rollout_salt": "sera_salt_2026",
+  "canary_hashes": [
+    "9e1e6f5e49475e901db76776f0e1159c0573e4aca0c3a269bab33ffb585a1f48"
+  ],
+  "updates": {
+    "rollout_percentage": 0,
+    "min_app_version": "1.0.0",
+    "recommended_app_version": "2.2.65",
+    "update_url": "https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-universal-0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1.apk",
+    "release_notes": "تحديث تجريبي لهاتف المطوّر: تنزيل أصغر مع التحقق من الحزمة والتوقيع والحفاظ على البيانات.",
+    "abi_urls": {
+      "universal": "https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-universal-0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1.apk",
+      "armeabi-v7a": "https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-armeabi-v7a-5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b.apk",
+      "arm64-v8a": "https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-arm64-v8a-924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c.apk",
+      "x86_64": "https://updates.almurtaqa.com/releases/v2.2.65/app-v2.2.65-x86_64-e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c.apk"
+    },
+    "abi_sha256": {
+      "universal": "0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1",
+      "armeabi-v7a": "5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b",
+      "arm64-v8a": "924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c",
+      "x86_64": "e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c"
+    },
+    "abi_size_bytes": {
+      "universal": 46589735,
+      "armeabi-v7a": 28706913,
+      "arm64-v8a": 29113749,
+      "x86_64": 29306327
+    },
+    "fallback_update_url": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/app-v2.2.65-universal-0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1.apk",
+    "fallback_abi_urls": {
+      "armeabi-v7a": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/app-v2.2.65-armeabi-v7a-5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b.apk",
+      "arm64-v8a": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/app-v2.2.65-arm64-v8a-924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c.apk",
+      "x86_64": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/app-v2.2.65-x86_64-e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c.apk"
+    },
+    "sha256": "0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1",
+    "size_bytes": 46589735,
+    "version_code": 263351470,
+    "abi_version_codes": {
+      "universal": 263351470,
+      "armeabi-v7a": 263351471,
+      "arm64-v8a": 263351472,
+      "x86_64": 263351474
+    },
+    "delta_updates": [
+      {
+        "format": "copy-gzip-v1",
+        "base_sha256": "8af70fae6ea9aea649927b5f8a4c7d8f0a1c129cc4784f675dfb2eb6fab76d12",
+        "base_size_bytes": 46589159,
+        "base_version_code": 263351460,
+        "target_abi": "universal",
+        "target_sha256": "0059b2d73ef885ae6f44ff50dc41ee349ea88181684a6fe4c5fe9b55bbc41fb1",
+        "target_size_bytes": 46589735,
+        "target_version_code": 263351470,
+        "patch_url": "https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-universal-8af70fae6ea9-a0da18bf912409a86e32d1384cc0bda40b2f187e85e1300ddce7aa77a8b90b7b.cdelta.gz",
+        "mirror_url": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-universal-8af70fae6ea9-a0da18bf912409a86e32d1384cc0bda40b2f187e85e1300ddce7aa77a8b90b7b.cdelta.gz",
+        "patch_sha256": "a0da18bf912409a86e32d1384cc0bda40b2f187e85e1300ddce7aa77a8b90b7b",
+        "patch_size_bytes": 10748478
+      },
+      {
+        "format": "copy-gzip-v1",
+        "base_sha256": "8af70fae6ea9aea649927b5f8a4c7d8f0a1c129cc4784f675dfb2eb6fab76d12",
+        "base_size_bytes": 46589159,
+        "base_version_code": 263351460,
+        "target_abi": "armeabi-v7a",
+        "target_sha256": "5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b",
+        "target_size_bytes": 28706913,
+        "target_version_code": 263351471,
+        "patch_url": "https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-armeabi-v7a-8af70fae6ea9-79d4eff23d11414192c7967a7066bc8da3978066ff151de70bc118f77279666f.cdelta.gz",
+        "mirror_url": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-armeabi-v7a-8af70fae6ea9-79d4eff23d11414192c7967a7066bc8da3978066ff151de70bc118f77279666f.cdelta.gz",
+        "patch_sha256": "79d4eff23d11414192c7967a7066bc8da3978066ff151de70bc118f77279666f",
+        "patch_size_bytes": 3847276
+      },
+      {
+        "format": "copy-gzip-v1",
+        "base_sha256": "c89c8b5bdb475b79bb2dd2af432fb24a9cf0e3d91b9c0c99eebf52b8b52d2e04",
+        "base_size_bytes": 28707421,
+        "base_version_code": 263351461,
+        "target_abi": "armeabi-v7a",
+        "target_sha256": "5f22837050321050b840c893fda836dece6ce68abe00e6667c4a6483a547214b",
+        "target_size_bytes": 28706913,
+        "target_version_code": 263351471,
+        "patch_url": "https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-armeabi-v7a-c89c8b5bdb47-5d49f9f52abe97a21499174097c34a76e71691a64e00dafb821738bde5cf2c48.cdelta.gz",
+        "mirror_url": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-armeabi-v7a-c89c8b5bdb47-5d49f9f52abe97a21499174097c34a76e71691a64e00dafb821738bde5cf2c48.cdelta.gz",
+        "patch_sha256": "5d49f9f52abe97a21499174097c34a76e71691a64e00dafb821738bde5cf2c48",
+        "patch_size_bytes": 3847261
+      },
+      {
+        "format": "copy-gzip-v1",
+        "base_sha256": "8af70fae6ea9aea649927b5f8a4c7d8f0a1c129cc4784f675dfb2eb6fab76d12",
+        "base_size_bytes": 46589159,
+        "base_version_code": 263351460,
+        "target_abi": "arm64-v8a",
+        "target_sha256": "924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c",
+        "target_size_bytes": 29113749,
+        "target_version_code": 263351472,
+        "patch_url": "https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-arm64-v8a-8af70fae6ea9-69d974817424b26888cf8ea443f85c48276ab7658c89fea2d67d0a195c94eec6.cdelta.gz",
+        "mirror_url": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-arm64-v8a-8af70fae6ea9-69d974817424b26888cf8ea443f85c48276ab7658c89fea2d67d0a195c94eec6.cdelta.gz",
+        "patch_sha256": "69d974817424b26888cf8ea443f85c48276ab7658c89fea2d67d0a195c94eec6",
+        "patch_size_bytes": 3510098
+      },
+      {
+        "format": "copy-gzip-v1",
+        "base_sha256": "f920a5446ed18e64ea10aa0e5e10800d80ee8c93e44b3e1234ba3410e5956897",
+        "base_size_bytes": 29110413,
+        "base_version_code": 263351462,
+        "target_abi": "arm64-v8a",
+        "target_sha256": "924eb08226a3fe62378c1a279d4fb44d7f5d9554932517386919ff448740602c",
+        "target_size_bytes": 29113749,
+        "target_version_code": 263351472,
+        "patch_url": "https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-arm64-v8a-f920a5446ed1-be55166cbc916ba41af96cb8bf90e0cad6b6ae73a8b27515af47467086c7105d.cdelta.gz",
+        "mirror_url": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-arm64-v8a-f920a5446ed1-be55166cbc916ba41af96cb8bf90e0cad6b6ae73a8b27515af47467086c7105d.cdelta.gz",
+        "patch_sha256": "be55166cbc916ba41af96cb8bf90e0cad6b6ae73a8b27515af47467086c7105d",
+        "patch_size_bytes": 3510094
+      },
+      {
+        "format": "copy-gzip-v1",
+        "base_sha256": "8af70fae6ea9aea649927b5f8a4c7d8f0a1c129cc4784f675dfb2eb6fab76d12",
+        "base_size_bytes": 46589159,
+        "base_version_code": 263351460,
+        "target_abi": "x86_64",
+        "target_sha256": "e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c",
+        "target_size_bytes": 29306327,
+        "target_version_code": 263351474,
+        "patch_url": "https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-x86_64-8af70fae6ea9-54ca818655c2274c5c913ac5a2635824eeb668263696806ff2e99945fee7171f.cdelta.gz",
+        "mirror_url": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-x86_64-8af70fae6ea9-54ca818655c2274c5c913ac5a2635824eeb668263696806ff2e99945fee7171f.cdelta.gz",
+        "patch_sha256": "54ca818655c2274c5c913ac5a2635824eeb668263696806ff2e99945fee7171f",
+        "patch_size_bytes": 3563048
+      },
+      {
+        "format": "copy-gzip-v1",
+        "base_sha256": "bc7b8d0fa7dc50d54e9d700d10e807d885359dbcbf5a3a11b641977b3ac5ced3",
+        "base_size_bytes": 29308583,
+        "base_version_code": 263351464,
+        "target_abi": "x86_64",
+        "target_sha256": "e4bfd73c4e217772ed8a3924310a556daeb5dd939b09a5fece0c0eb42121ac0c",
+        "target_size_bytes": 29306327,
+        "target_version_code": 263351474,
+        "patch_url": "https://updates.almurtaqa.com/releases/v2.2.65/delta-v2.2.65-x86_64-bc7b8d0fa7dc-874796b1019b26768435b61a433bf9d7bdec6498f4ceceef7668164b302f7b89.cdelta.gz",
+        "mirror_url": "https://github.com/ahmedghazi0102-boop/cinemana-plus-app/releases/download/v2.2.65/delta-v2.2.65-x86_64-bc7b8d0fa7dc-874796b1019b26768435b61a433bf9d7bdec6498f4ceceef7668164b302f7b89.cdelta.gz",
+        "patch_sha256": "874796b1019b26768435b61a433bf9d7bdec6498f4ceceef7668164b302f7b89",
+        "patch_size_bytes": 3563046
+      }
+    ]
+  },
+  "trending": {
+    "enabled": true,
+    "url": "https://cinemana-trending.gefos893.workers.dev/trending.json",
+    "sample_permille": 200,
+    "remote_weight": 0.6
+  },
+  "stills_cdn_urls": [
+    "https://cinemana-stills-ar.pages.dev",
+    "https://raw.githubusercontent.com/ahmedghazi0102-boop/cinemana-stills-cdn/main",
+    "https://raw.githubusercontent.com/kazidan4-cmd/cinemana-stills-mirror/main"
+  ],
+  "signature": "656e713fa7d7b65f77c1f9c707175de5c0bb44b9dfe7cd5cebe0fefe83eebc308419bb6e1cd16371ede3ded1815d9e156e5f7f15c2ddf6a1f512d8624a7d6808"
+}

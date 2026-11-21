@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "purpose": "cinemana.playback-routing",
+  "sequence": 1,
+  "mode": "legacy",
+  "key_id": "ed25519_pub_v2",
+  "signature": "c90434eb3e722c0ce23b6089e35f9b4d8c2fc6253a9cab5d5d65f97a8e0648f38213ed34a6ae3a18d557f215a0fe02cc50a6fe0d2166f50b0178a3b1e221d303"
+}

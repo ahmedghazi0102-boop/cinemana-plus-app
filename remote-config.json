@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "config_version": 31,
-  "config_id": "ota_v2.2.65_c31",
+  "config_version": 32,
+  "config_id": "ota_v2.2.65_c32",
   "key_id": "ed25519_pub_v2",
-  "issued_at": "2026-11-16T22:11:35.252781Z",
-  "expires_at": "2026-12-16T22:11:35.252781Z",
+  "issued_at": "2026-12-03T01:59:51.694651Z",
+  "expires_at": "2027-01-01T01:59:51.694651Z",
   "kill_switch": false,
   "rollout_percentage": 0,
   "rollout_salt": "sera_salt_2026",
@@ -153,7 +153,10 @@
   },
   "trending": {
     "enabled": true,
+    "mode": "curated",
     "url": "https://cinemana-trending.gefos893.workers.dev/trending.json",
+    "feed_base_url": "https://release-control-0770.pages.dev/trending-curated",
+    "ingest_url": "https://cinemana-trending.gefos893.workers.dev/ping",
     "sample_permille": 200,
     "remote_weight": 0.6
   },
@@ -162,5 +165,5 @@
     "https://raw.githubusercontent.com/ahmedghazi0102-boop/cinemana-stills-cdn/main",
     "https://raw.githubusercontent.com/kazidan4-cmd/cinemana-stills-mirror/main"
   ],
-  "signature": "656e713fa7d7b65f77c1f9c707175de5c0bb44b9dfe7cd5cebe0fefe83eebc308419bb6e1cd16371ede3ded1815d9e156e5f7f15c2ddf6a1f512d8624a7d6808"
+  "signature": "8163fc111181554614a1e3b2ef437e7c4054a3f25ede05ef121ebf9375811e50b00d99337e15446a6c625a901054bafc6f959ff81feb0da69b529a20ac411107"
 }
